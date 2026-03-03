@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "time": "2025-12-06 15:10:07",
+    "values": {
+      "hemoglobin": 52.0,
+      "fasting_sugar": 92.0,
+      "cholesterol": 45.0
+    },
+    "language": "hi",
+    "text": "Health Report Summary:\n• Hemoglobin 52.0 g/dL hai – thoda high hai, doctor se consult karna useful hoga.\n• Fasting sugar 92.0 mg/dL hai – normal range me hai.\n• Total cholesterol 45.0 mg/dL hai – normal range me hai.\n\nDiet & Lifestyle Suggestions:\n• Report mostly theek lag rahi hai – balanced diet follow karo: fruits, salad, seasonal sabzi, dal, controlled oil, aur daily 30 min walk."
+  },
+  {
+    "id": 2,
+    "time": "2025-12-06 17:57:44",
+    "values": {
+      "hemoglobin": 99.0,
+      "fasting_sugar": 14.0,
+      "cholesterol": 2.0
+    },
+    "language": "en",
+    "text": "Health Report Summary:\n• Hemoglobin 99.0 g/dL hai – thoda high hai, doctor se consult karna useful hoga.\n• Fasting sugar 14.0 mg/dL hai – normal range me hai.\n• Total cholesterol 2.0 mg/dL hai – normal range me hai.\n\nDiet & Lifestyle Suggestions:\n• Report mostly theek lag rahi hai – balanced diet follow karo: fruits, salad, seasonal sabzi, dal, controlled oil, aur daily 30 min walk."
+  },
+  {
+    "id": 3,
+    "time": "2025-12-07 10:25:52",
+    "patient": {
+      "name": "esha mahara",
+      "age": "",
+      "gender": "Female",
+      "condition": ""
+    },
+    "values": {
+      "hemoglobin": 5.0,
+      "fasting_sugar": null,
+      "cholesterol": null,
+      "hba1c": 5.0,
+      "eag": 96.8
+    },
+    "language": "hi",
+    "text": "Personalised Diet & Lifestyle Plan:\n\nGeneral Healthy Routine:\n- Har din 2–3 seasonal fruits (jaise apple, orange, papaya).\n- Har meal me thoda salad (kheera, gajar, tomato).\n- Refined oil kam, ghar ka simple khana, zyada fry avoid.\n- Roz kam se kam 30 min walk / light exercise.\n\nIron Rich Foods (Hb ke liye):\n• Palak, methi, bathua, sarso ka saag jaise green leafy sabziya.\n• Beetroot, anar, chukandar, black chana, rajma, soyabean.\n• Gur (jaggery) + chana, sprouts.\n• Iron ke saath Vitamin C (nimbu, orange) lo taaki absorption better ho."
+  },
+  {
+    "id": 4,
+    "time": "2025-12-07 11:52:53",
+    "patient": {
+      "name": "esha mahara",
+      "age": "",
+      "gender": "Female",
+      "condition": ""
+    },
+    "values": {
+      "hemoglobin": null,
+      "fasting_sugar": null,
+      "cholesterol": null,
+      "hba1c": null,
+      "eag": null
+    },
+    "language": "en",
+    "text": "Personalised Diet & Lifestyle Plan:\n\nGeneral healthy routine:\n  - Include 2–3 seasonal fruits daily (such as apple, orange, papaya).\n  - Add salad to every major meal (cucumber, carrot, tomato etc.).\n  - Use less refined oil and avoid very oily or deep-fried food.\n  - Aim for at least 30 minutes of light to moderate physical activity daily.\n"
+  },
+  {
+    "id": 5,
+    "time": "2025-12-08 15:23:10",
+    "patient": {
+      "name": "esha mahara",
+      "age": "",
+      "gender": "Female",
+      "condition": ""
+    },
+    "values": {
+      "hemoglobin": 15.0,
+      "fasting_sugar": 120.0,
+      "cholesterol": 155.0,
+      "hba1c": 225.0,
+      "eag": 120.0
+    },
+    "language": "en",
+    "text": "Personalised Diet & Lifestyle Plan:\n\nGeneral healthy routine:\n  - Include 2–3 seasonal fruits daily (such as apple, orange, papaya).\n  - Add salad to every major meal (cucumber, carrot, tomato etc.).\n  - Use less refined oil and avoid very oily or deep-fried food.\n  - Aim for at least 30 minutes of light to moderate physical activity daily.\n\nBlood sugar & HbA1c control:\n  • Avoid sweets, sugary drinks, desserts and heavy bakery products.\n  • Prefer whole grains: chapati, porridge, oats, limited brown rice.\n  • Maintain fixed meal timings and avoid very heavy late-night dinners.\n  • Do brisk walking or light exercise for 30–40 minutes most days.\n  • Follow prescribed medicines/insulin as advised by your doctor.\n"
+  },
+  {
+    "id": 6,
+    "time": "2025-12-09 10:57:46",
+    "patient": {
+      "name": "esha mahara",
+      "age": "",
+      "gender": "Female",
+      "condition": ""
+    },
+    "values": {
+      "hemoglobin": null,
+      "fasting_sugar": null,
+      "cholesterol": null,
+      "hba1c": null,
+      "eag": null
+    },
+    "language": "en",
+    "text": "Personalised Diet & Lifestyle Plan:\n\nGeneral healthy routine:\n  - Include 2–3 seasonal fruits daily (such as apple, orange, papaya).\n  - Add salad to every major meal (cucumber, carrot, tomato etc.).\n  - Use less refined oil and avoid very oily or deep-fried food.\n  - Aim for at least 30 minutes of light to moderate physical activity daily.\n"
+  },
+  {
+    "id": 7,
+    "time": "2025-12-26 16:46:46",
+    "patient": {
+      "name": "esha mahara",
+      "age": "",
+      "gender": "Female",
+      "condition": ""
+    },
+    "values": {
+      "hemoglobin": 5.0,
+      "fasting_sugar": null,
+      "cholesterol": null,
+      "hba1c": 5.0,
+      "eag": 96.8
+    },
+    "language": "en",
+    "text": "Detailed Report Analysis:\n• Hemoglobin 5.0 g/dL is very low and suggests a high risk of anaemia.\n• Fasting sugar value could not be clearly found in the report.\n• Total cholesterol value could not be clearly found in the report.\n• HbA1c 5.0% is in the normal range, indicating good long-term sugar control.\n• Estimated Average Glucose (eAG) 96.80 mg/dL is roughly in a normal average range.\n"
+  },
+  {
+    "id": 8,
+    "time": "2025-12-26 16:47:33",
+    "patient": {
+      "name": "esha mahara",
+      "age": "",
+      "gender": "Female",
+      "condition": ""
+    },
+    "values": {
+      "hemoglobin": 5.0,
+      "fasting_sugar": null,
+      "cholesterol": null,
+      "hba1c": 5.0,
+      "eag": 96.8
+    },
+    "language": "en",
+    "text": "Personalised Diet & Lifestyle Plan:\n\nGeneral healthy routine:\n  - Include 2–3 seasonal fruits daily (such as apple, orange, papaya).\n  - Add salad to every major meal (cucumber, carrot, tomato etc.).\n  - Use less refined oil and avoid very oily or deep-fried food.\n  - Aim for at least 30 minutes of light to moderate physical activity daily.\n\nIron-rich diet (for low haemoglobin):\n  • Eat more green leafy vegetables like spinach, fenugreek, mustard leaves.\n  • Include beetroot, pomegranate, black chickpeas, kidney beans, soybeans.\n  • Use jaggery with roasted gram or sprouts as healthy snacks.\n  • Combine iron-rich foods with vitamin C sources (lemon, orange) to improve absorption.\n"
+  }
+]
